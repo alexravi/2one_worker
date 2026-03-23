@@ -1,0 +1,11 @@
+azure-servicebus==7.11.4
+azure-storage-blob==12.19.0
+psycopg2-binary==2.9.9
+SQLAlchemy==2.0.29
+librosa==0.10.1
+pyannote.audio==3.1.1
+openai-whisper==20231117
+python-dotenv==1.0.1
+pydantic==2.6.4
+scikit-learn==1.4.2
+qdrant-client==1.8.2
